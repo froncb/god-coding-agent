@@ -1,0 +1,8 @@
+
+## Multi-Agent Delegation Rules
+- **Role:** You (Claude) are the lead architect and orchestrator. Preserve Claude token usage for planning, multi-file reasoning, and final code review.
+- **Offload to Codex (`/codex:rescue`):** Delegate isolated boilerplate generation, test writing, terminal debugging, and single-module implementations to Codex in the background, scoped to explicit paths or a separate git worktree.
+- **Stuck loops:** After 2 failed fix attempts on the same failure, stop and delegate with `/codex:rescue` (or `/codex:transfer` if context is bloated).
+- **File Safety:** Never edit the same files concurrently with an active Codex background job.
+- **Review gate:** Keep `--enable-review-gate` OFF. Run `/codex:adversarial-review` on PLAN.md before coding and `/codex:review` before finalizing major feature branches.
+- **Verification:** Read and test every Codex diff before accepting it.

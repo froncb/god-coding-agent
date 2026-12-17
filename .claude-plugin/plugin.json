@@ -1,0 +1,8 @@
+{
+  "name": "god-coding-agent",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Fable orchestrates, Codex (GPT-6.3 Astra) grinds: routes planning/architecture to Claude and offloads adversarial review, background modules, stuck-loop debugging and pre-PR review to the Codex plugin to stretch Claude quota.",
+  "author": { "name": "PHNTM AI" },
+  "keywords": ["orchestration", "codex", "multi-agent", "routing", "quota"]
+}

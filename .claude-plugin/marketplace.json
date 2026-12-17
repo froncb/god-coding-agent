@@ -1,0 +1,11 @@
+{
+  "name": "god-coding-agent-marketplace",
+  "owner": { "name": "PHNTM AI" },
+  "plugins": [
+    {
+      "name": "god-coding-agent",
+      "source": "./",
+      "description": "Fable orchestrates, Codex grinds. Multi-agent routing for Claude Code + the Codex plugin."
+    }
+  ]
+}
